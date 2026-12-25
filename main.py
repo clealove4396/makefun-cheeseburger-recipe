@@ -1,13 +1,13 @@
 """Entry for: One-Line Cheeseburger Recipe
 
-Writes the one-line entry to /output/entry.txt (148 of at most 160 characters).
+Writes the one-line entry to /output/entry.txt (150 of at most 160 characters).
 Falls back to ./output/entry.txt only where /output cannot be created (local runs).
 """
 
 import os
 
 ENTRY = (
-    'Toast a soft bun, smash 45g beef thin, salt, sear lacy edges, melt American cheese, add pickles, onion, ketchup and mustard, wrap 1 minute to steam.'
+    'Toast a soft bun; smash 45g beef thin, salt, sear lacy edges, melt American cheese, add pickle, diced onion, ketchup, mustard; wrap 1 minute to steam.'
 )
 
 
